@@ -1,0 +1,10 @@
+{
+  "id": "satzfeder",
+  "name": "SatzUndFeder",
+  "version": "0.9.4",
+  "minAppVersion": "1.5.0",
+  "description": "Typst-Dateien bearbeiten: Syntaxfarben, Vorschläge, unabhängige Parameterhilfe und Textbausteine.",
+  "author": "Michael Bussmann",
+  "isDesktopOnly": false,
+  "authorUrl": "https://typst.service-oh.de"
+}
