@@ -1,0 +1,10 @@
+{
+  "compilerSettings": {
+    "compiler": "typst",
+    "root": "",
+    "main": "",
+    "output": "",
+    "live": true,
+    "delay": 1000
+  }
+}
