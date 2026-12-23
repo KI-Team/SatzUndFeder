@@ -1,6 +1,6 @@
 ![SatzUndFeder – S&F mit goldener Federspitze](logo.png)
 
-# SatzUndFeder für Obsidian · 0.9.4
+# SatzUndFeder für Obsidian · 0.9.8
 
 Der Editor öffnet Typst-Quelldateien im lokalen Obsidian-Vault. Zum Schreiben genügt das Plugin. Auf dem Desktop stehen zusätzlich Syntaxprüfung, PDF-Erstellung und Live-Vorschau mit einem lokal installierten Typst-Compiler zur Verfügung.
 
